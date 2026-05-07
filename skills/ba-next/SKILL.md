@@ -7,10 +7,10 @@ Read `core/contract.yaml`, `core/contract-behavior.md`, and `core/workflows/next
 
 Inspect only:
 
-- `PROJECT-HOME.md`
-- `intake.md`
-- `backbone.md`
-- `user-stories.md`
-- `srs-lite.md`
+- `plans/{slug}-{date}/PROJECT-HOME.md`
+- `plans/{slug}-{date}/intake.md`
+- `plans/{slug}-{date}/backbone.md`
+- `plans/{slug}-{date}/user-stories.md`
+- `plans/{slug}-{date}/srs-lite.md`
 
 Recommend one exact next command without mutating artifacts.

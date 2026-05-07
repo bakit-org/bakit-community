@@ -19,7 +19,18 @@ for file in "${required_skills[@]}"; do
   }
 done
 
-if rg -q 'ba-collab|ba-notion|wireframes|package' skills; then
+rg -q 'plans/\{slug\}-\{date\}/PROJECT-HOME.md' skills/ba-next/SKILL.md
+rg -q 'plans/\{slug\}-\{date\}/srs-lite.md' skills/ba-next/SKILL.md
+rg -q 'plans/\{slug\}-\{date\}/PROJECT-HOME.md' skills/ba-status/SKILL.md
+rg -q 'plans/\{slug\}-\{date\}/srs-lite.md' skills/ba-status/SKILL.md
+
+if rg -q 'ba-collab|ba-notion' skills; then
+  echo "paid-only skill wording leaked into community skills"
+  exit 1
+fi
+
+if rg -ni 'wireframes?|packag(?:e|es|ed|ing)|publish(?:es|ed|ing)?' skills/ba-do/SKILL.md skills/ba-next/SKILL.md skills/ba-status/SKILL.md skills/ba-start/SKILL.md skills/ba-start/steps/*.md \
+  | rg -vi 'outside Community scope|point to `docs/upgrade.md`|Do not|Never emit'; then
   echo "paid-only skill wording leaked into community skills"
   exit 1
 fi
