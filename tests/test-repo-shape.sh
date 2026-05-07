@@ -16,6 +16,9 @@ for file in "${required_files[@]}"; do
 done
 
 blocked_paths=(
+  03_modules
+  04_compiled
+  COLLAB-HOME.md
   skills/ba-collab/SKILL.md
   skills/ba-notion/SKILL.md
   designs
