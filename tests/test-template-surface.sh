@@ -16,7 +16,7 @@ for file in "${required_templates[@]}"; do
   }
 done
 
-if rg -q 'module|delegation|wireframe|compiled html|notion' templates/*.md; then
+if rg -qi 'modules?|collaboration|packag(?:e|es|ed|ing)|publish(?:es|ed|ing)?|client delivery|delegation|wireframes?|compiled html|notion|governance|review packets?|stakeholder-ready|agency|multiple contributors' templates/*.md; then
   echo "paid-only wording leaked into community templates"
   exit 1
 fi
