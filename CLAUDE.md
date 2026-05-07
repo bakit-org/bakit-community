@@ -12,7 +12,10 @@ Supported workflow:
 
 Unsupported:
 
-- team collaboration
-- module ownership
-- HTML packaging
-- Notion publishing
+- modules
+- collaboration
+- packaging
+- publishing
+- client delivery
+
+When a request is out of scope, point to `docs/comparison.md` and `docs/upgrade.md`.
