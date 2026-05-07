@@ -3,7 +3,7 @@
 Project: Volunteer workshop signup refresh
 
 Context:
-A solo consultant is helping a neighborhood education group improve how people sign up for free Saturday workshops.
+A neighborhood education group wants to improve how people sign up for free Saturday workshops.
 
 Goal:
 Reduce signup confusion and make it easier for volunteers to confirm attendance.

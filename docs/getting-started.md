@@ -6,6 +6,18 @@ Use it when you want a simple path from rough notes to structured output:
 
 `input -> intake -> backbone -> stories -> srs-lite`
 
+Start with one raw markdown note such as `tests/fixtures/sample-input.md`.
+
+Run one of these entry points:
+
+- `/ba-do` if you want the agent to route the next step from plain language
+- `/ba-start intake` if you want to begin directly at intake
+
+Then use:
+
+- `/ba-next` to keep moving through the workflow
+- `/ba-status` to check what exists and what is next
+
 Community fits:
 
 - one operator

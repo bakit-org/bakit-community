@@ -6,10 +6,13 @@ Upgrade when the work stops being a solo, non-commercial BA workflow.
 
 Common triggers:
 
-- another person needs to contribute or review
+- multiple contributors need to contribute or review
+- module ownership needs to be split across people
 - governance or approval history matters
 - you need packaging for handoff or delivery
-- the work is for a client
+- you need a publishing integration
+- the work needs higher operational discipline across repeated delivery
+- the work is client work
 - the work becomes commercial or agency-facing
 
 Stay on Community if one operator can run the analysis end to end in markdown.
