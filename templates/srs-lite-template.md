@@ -1,32 +1,9 @@
-# SRS-lite
+# SRS-Lite
 
-## Overview
-
-## Objective
-
-## Users And Context
-
-## Scope
-### Included
-- 
-
-### Excluded
-- 
-
-## Functional Requirements
-- FR1:
-- FR2:
-
-## Non-Functional Requirements
-- NFR1:
-- NFR2:
-
-## User Stories Reference
-- `user-stories.md`
-
-## Assumptions
-- 
-
+## Scope Summary
+## Actors
+## Functional Flows
+## Business Rules
+## Data Inputs And Outputs
+## Validation Rules
 ## Open Questions
-- 
-

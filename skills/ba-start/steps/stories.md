@@ -1,21 +1,9 @@
-# Stories Step
+# Community Stories
 
-## Goal
-Translate the backbone into a small set of user stories with acceptance criteria.
-
-## Create
-- `user-stories.md` from `templates/user-story-template.md`
-
-## Derive From Backbone
-- user roles
-- key capabilities
-- outcome statements
-- acceptance criteria
-
-## Update Project Home
-- Mark `Stories` as current or complete.
-- Set the next step to `srs-lite.md`.
-
-## Guardrails
-- Keep stories testable.
-- Keep the output within the Community workflow.
+- Prerequisite: require `plans/{slug}-{date}/backbone.md`.
+- Save path: `plans/{slug}-{date}/user-stories.md`.
+- Generate from `templates/user-story-template.md`.
+- Source of truth: `backbone.md` remains the source of truth, with `user-stories.md` derived from it.
+- Include acceptance criteria for each story.
+- Keep the story set suitable for one operator and one linear project lane.
+- Do not generate wireframe, module, or packaging artifacts.

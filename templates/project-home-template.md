@@ -1,34 +1,19 @@
 # PROJECT-HOME
 
-## Project
-- Name:
-- Slug:
-- Date:
-- Owner:
+## Summary
+- Project:
+- Date set:
+- Current step:
+- Recommended next command:
 
-## Workflow Status
-- Input:
-- Intake:
-- Backbone:
-- Stories:
-- SRS-lite:
+## Scope Snapshot
+- Problem:
+- Goal:
+- In scope:
+- Out of scope:
 
-## Problem Summary
-
-## Outcome Goal
-
-## Scope
-### In Scope
-- 
-
-### Out of Scope
-- 
-
-## Artifact Index
-- `intake.md`
-- `backbone.md`
-- `user-stories.md`
-- `srs-lite.md`
-
-## Next Step
-
+## Artifact Status
+- intake.md
+- backbone.md
+- user-stories.md
+- srs-lite.md

@@ -1,25 +1,9 @@
-# SRS-lite Step
+# Community SRS-Lite
 
-## Goal
-Condense the workflow into a lightweight software requirements summary.
-
-## Create
-- `srs-lite.md` from `templates/srs-lite-template.md`
-
-## Derive From Earlier Artifacts
-- objective
-- users and context
-- scope
-- functional requirements
-- non-functional requirements
-- assumptions
-- open questions
-
-## Update Project Home
-- Mark `SRS-lite` as complete.
-- Set workflow status to complete.
-
-## Guardrails
-- Keep it concise.
-- Reference `user-stories.md` instead of duplicating full detail.
-
+- Prerequisite: require `plans/{slug}-{date}/backbone.md` and `plans/{slug}-{date}/user-stories.md`.
+- Save path: `plans/{slug}-{date}/srs-lite.md`.
+- Generate from `templates/srs-lite-template.md`.
+- Source of truth: `backbone.md` remains the source of truth, with `user-stories.md` supplying story detail.
+- Keep the output suitable for one operator and one linear project lane.
+- Capture only core flows, rules, data inputs/outputs, and validations.
+- Do not generate wireframe, module, or packaging artifacts.

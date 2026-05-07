@@ -1,26 +1,9 @@
-# Backbone Step
+# Community Backbone
 
-## Goal
-Turn intake into a stable requirements backbone.
-
-## Create
-- `backbone.md` from `templates/requirements-backbone-template.md`
-
-## Derive From Intake
-- goal
-- users
-- needs
-- functional requirements
-- non-functional requirements
-- business rules
-- constraints
-- risks
-
-## Update Project Home
-- Mark `Backbone` as current or complete.
-- Set the next step to `user-stories.md`.
-
-## Guardrails
-- Keep requirements implementation-neutral.
-- Record unknowns in `Open Decisions`.
-
+- Prerequisite: require `plans/{slug}-{date}/intake.md`.
+- Save path: `plans/{slug}-{date}/backbone.md`.
+- Build from `templates/requirements-backbone-template.md`.
+- Source of truth: treat `backbone.md` as the source of truth after creation.
+- Keep the project suitable for one operator and one linear project lane.
+- Keep it concise and decision-oriented.
+- Do not generate wireframe, module, or packaging artifacts.

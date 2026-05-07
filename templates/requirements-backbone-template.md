@@ -1,31 +1,11 @@
 # Requirements Backbone
 
-## Goal
-
-## Users
-- Primary:
-- Secondary:
-
-## Needs
-- 
-
+## Scope Lock
+## Business Goals
+## Success Criteria
+## Actors
+## Feature Map
 ## Functional Requirements
-- FR1:
-- FR2:
-
 ## Non-Functional Requirements
-- NFR1:
-- NFR2:
-
-## Business Rules
-- 
-
-## Constraints
-- 
-
+## Assumptions
 ## Risks
-- 
-
-## Open Decisions
-- 
-

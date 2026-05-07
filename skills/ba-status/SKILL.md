@@ -1,26 +1,9 @@
-# ba-status
+---
+name: ba-status
+description: Inspect the BA-kit Community artifact set and report status.
+---
 
-Summarize Community project progress across the minimal artifact set.
+Read `core/contract.yaml`, `core/contract-behavior.md`, and `core/workflows/status.md`.
 
-## Track Only
-- `PROJECT-HOME.md`
-- `intake.md`
-- `backbone.md`
-- `user-stories.md`
-- `srs-lite.md`
-
-## Report Format
-- Project:
-- Workflow stage:
-- Present artifacts:
-- Missing artifacts:
-- Recommended next step:
-
-## Rules
-- Keep the report concise.
-- Use the Community workflow only.
-- Treat missing files as incomplete, not errors.
-
-## Boundary
-Do not mention workflows outside the Community scope.
-If the user asks for them, direct the user to `docs/upgrade.md`.
+Print status for the Community artifact set only.
+Do not invent module or compiled output sections.

@@ -1,26 +1,10 @@
-# Intake Form
+# Intake
 
-## Raw Request
-
-## Request Summary
-
-## Problem To Solve
-
-## Target User
-
-## Desired Outcome
-
+## Project Context
+## Problem Statement
+## Goals
+## Stakeholders
+## Raw Requirements
 ## Constraints
-- Time:
-- Budget:
-- Technical:
-- Business:
-
 ## Assumptions
-- 
-
 ## Open Questions
-- 
-
-## Recommendation
-

@@ -1,24 +1,13 @@
 # User Stories
 
-## Story List
+## Story Map
 
-### US1
-As a `user`
-I want `capability`
-So that `outcome`
+### Story 1
+As a ...
+I want ...
+So that ...
 
-Acceptance Criteria
-- Given
-- When
-- Then
-
-### US2
-As a `user`
-I want `capability`
-So that `outcome`
-
-Acceptance Criteria
-- Given
-- When
-- Then
-
+#### Acceptance Criteria
+- Given ...
+- When ...
+- Then ...
