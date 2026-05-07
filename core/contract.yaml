@@ -1,0 +1,43 @@
+version: 1
+defaults:
+  language: vi
+  date_token_format: "YYMMDD-HHmm"
+paths:
+  project_root: "plans/{slug}-{date}"
+  project_home: "plans/{slug}-{date}/PROJECT-HOME.md"
+  intake: "plans/{slug}-{date}/intake.md"
+  backbone: "plans/{slug}-{date}/backbone.md"
+  stories: "plans/{slug}-{date}/user-stories.md"
+  srs_lite: "plans/{slug}-{date}/srs-lite.md"
+resolution:
+  slug_sources: ["explicit", "project_directories"]
+  date_sources: ["explicit", "project_directory"]
+  strict_exact_match: true
+  never_use_mtime: true
+commands:
+  intake:
+    mutable: true
+    requires: []
+    outputs: ["project_home", "intake"]
+  backbone:
+    mutable: true
+    requires: ["intake"]
+    outputs: ["project_home", "backbone"]
+  stories:
+    mutable: true
+    requires: ["backbone"]
+    outputs: ["stories"]
+  srs_lite:
+    mutable: true
+    requires: ["backbone", "stories"]
+    outputs: ["srs_lite"]
+  status:
+    mutable: false
+    requires: []
+    outputs: []
+  next:
+    mutable: false
+    requires: []
+    outputs: []
+source_of_truth_order: ["backbone", "intake"]
+next_step_order: ["intake", "backbone", "stories", "srs_lite", "status"]
