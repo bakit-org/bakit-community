@@ -5,7 +5,10 @@ Use the repo-native skills in `skills/`.
 Primary commands:
 
 - `/ba-do`
-- `/ba-start`
+- `/ba-start intake`
+- `/ba-start backbone`
+- `/ba-start stories`
+- `/ba-start srs-lite`
 - `/ba-next`
 - `/ba-status`
 

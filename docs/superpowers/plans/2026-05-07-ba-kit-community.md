@@ -184,7 +184,10 @@ Use the repo-native skills in `skills/`.
 Primary commands:
 
 - `/ba-do`
-- `/ba-start`
+- `/ba-start intake`
+- `/ba-start backbone`
+- `/ba-start stories`
+- `/ba-start srs-lite`
 - `/ba-next`
 - `/ba-status`
 
@@ -270,7 +273,7 @@ Expected: `core/contract.yaml: No such file or directory`
 ```yaml
 version: 1
 defaults:
-  language: vi
+  language: en
   date_token_format: "YYMMDD-HHmm"
 paths:
   project_root: "plans/{slug}-{date}"
@@ -336,9 +339,9 @@ Route freeform BA text to exactly one Community command.
 <route_table>
 - status or progress -> `ba-status`
 - next step or continue -> `ba-next`
-- new BA work from raw input -> `ba-start`
-- explicit intake/backbone/stories/srs-lite request -> `ba-start`
-- request for team, client delivery, packaging, publishing, or module ownership -> explain Community scope and point to paid
+- new BA work from raw input -> `ba-start intake`
+- explicit intake/backbone/stories/srs-lite request -> the matching `ba-start <step>`
+- request for team, client delivery, packaging, publishing, or module ownership -> explain Community scope and point to `docs/comparison.md` and `docs/upgrade.md`
 </route_table>
 ```
 
@@ -351,10 +354,10 @@ Recommend the next Community command from the current artifact set.
 
 <rules>
 1. no intake -> `ba-start intake`
-2. intake exists and no backbone -> `ba-start backbone --slug <slug>`
-3. backbone exists and no stories -> `ba-start stories --slug <slug>`
-4. stories exist and no srs-lite -> `ba-start srs-lite --slug <slug>`
-5. everything exists -> `ba-status --slug <slug>`
+2. intake exists and no backbone -> `ba-start backbone --slug <slug> --date <date>`
+3. backbone exists and no stories -> `ba-start stories --slug <slug> --date <date>`
+4. stories exist and no srs-lite -> `ba-start srs-lite --slug <slug> --date <date>`
+5. everything exists -> `ba-status --slug <slug> --date <date>`
 </rules>
 ```
 
@@ -595,11 +598,14 @@ Read `core/contract.yaml`, `core/contract-behavior.md`, and `core/workflows/do.m
 
 Route only to:
 
-- `ba-start`
+- `ba-start intake`
+- `ba-start backbone`
+- `ba-start stories`
+- `ba-start srs-lite`
 - `ba-next`
 - `ba-status`
 
-If the request needs collaboration, publishing, packaging, or client delivery, explain that it is outside Community scope and point to `docs/upgrade.md`.
+If the request needs modules, collaboration, publishing, packaging, or client delivery, explain that it is outside Community scope and point to `docs/comparison.md` and `docs/upgrade.md`.
 ```
 
 `skills/ba-next/SKILL.md`
@@ -943,6 +949,9 @@ Use these exact artifact and command names consistently:
 - `user-stories.md`
 - `srs-lite.md`
 - `ba-do`
-- `ba-start`
+- `ba-start intake`
+- `ba-start backbone`
+- `ba-start stories`
+- `ba-start srs-lite`
 - `ba-next`
 - `ba-status`

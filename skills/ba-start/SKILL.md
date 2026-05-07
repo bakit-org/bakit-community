@@ -8,6 +8,9 @@ Required read order:
 2. `core/contract-behavior.md`
 3. the matching step file under `steps/`
 
+When `--date` is required, use the contract token format `YYMMDD-HHmm`.
+When more than one `plans/{slug}-{date}` project set exists, require explicit `--slug` and `--date` instead of guessing.
+
 Supported subcommands:
 
 - `intake`

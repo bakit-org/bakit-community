@@ -1,6 +1,6 @@
 version: 1
 defaults:
-  language: vi
+  language: en
   date_token_format: "YYMMDD-HHmm"
 paths:
   project_root: "plans/{slug}-{date}"
@@ -26,11 +26,11 @@ commands:
   stories:
     mutable: true
     requires: ["backbone"]
-    outputs: ["stories"]
+    outputs: ["project_home", "stories"]
   srs_lite:
     mutable: true
     requires: ["backbone", "stories"]
-    outputs: ["srs_lite"]
+    outputs: ["project_home", "srs_lite"]
   status:
     mutable: false
     requires: []

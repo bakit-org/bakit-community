@@ -1,7 +1,7 @@
 # BA-kit Community Design
 
 Date: 2026-05-07
-Status: Draft for user review
+Status: Approved
 
 ## Summary
 

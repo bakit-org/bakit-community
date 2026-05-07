@@ -17,6 +17,8 @@ Then use:
 
 - `/ba-next` to keep moving through the workflow
 - `/ba-status` to check what exists and what is next
+- if more than one `plans/{slug}-{date}` project set exists, pass `--slug` and `--date` explicitly
+- the `--date` token format is `YYMMDD-HHmm`, for example `260507-1030`
 
 Community fits:
 

@@ -2,7 +2,7 @@
 
 - Prerequisite: require raw input or pasted text.
 - Save path: `plans/{slug}-{date}/intake.md`.
-- Create `PROJECT-HOME.md` from `templates/project-home-template.md`.
+- Create `plans/{slug}-{date}/PROJECT-HOME.md` from `templates/project-home-template.md`.
 - Normalize into `templates/intake-form-template.md`.
 - Source of truth: `intake.md` until `backbone.md` exists.
 - Keep the project suitable for one operator and one linear project lane.
