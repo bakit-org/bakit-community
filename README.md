@@ -13,3 +13,15 @@ See:
 - `docs/getting-started.md`
 - `docs/comparison.md`
 - `docs/upgrade.md`
+
+## Validation
+
+Run the repo checks:
+
+```bash
+bash tests/test-repo-shape.sh
+bash tests/test-contract-community.sh
+bash tests/test-template-surface.sh
+bash tests/test-skill-surface.sh
+bash tests/test-boundary-docs.sh
+```
