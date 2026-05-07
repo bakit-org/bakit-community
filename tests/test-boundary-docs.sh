@@ -41,4 +41,4 @@ if rg -qi "unlimited team|collaboration built in|notion publish|compiled html" R
   exit 1
 fi
 
-echo "boundary docs ok"
+echo "community docs ok"
