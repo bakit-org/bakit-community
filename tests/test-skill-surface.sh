@@ -19,6 +19,9 @@ for file in "${required_skills[@]}"; do
   }
 done
 
+rg -q 'modules' skills/ba-do/SKILL.md
+rg -q 'docs/comparison.md' skills/ba-do/SKILL.md
+rg -q 'docs/upgrade.md' skills/ba-do/SKILL.md
 rg -q 'plans/\{slug\}-\{date\}/PROJECT-HOME.md' skills/ba-next/SKILL.md
 rg -q 'plans/\{slug\}-\{date\}/srs-lite.md' skills/ba-next/SKILL.md
 rg -q 'plans/\{slug\}-\{date\}/PROJECT-HOME.md' skills/ba-status/SKILL.md

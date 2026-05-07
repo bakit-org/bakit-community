@@ -11,4 +11,4 @@ Route only to:
 - `ba-next`
 - `ba-status`
 
-If the request needs collaboration, publishing, packaging, or client delivery, explain that it is outside Community scope and point to `docs/upgrade.md`.
+If the request needs modules, collaboration, publishing, packaging, or client delivery, explain that it is outside Community scope and point to `docs/comparison.md` and `docs/upgrade.md`.
