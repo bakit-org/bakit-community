@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+repo_root="$(cd "$script_dir/.." && pwd)"
+
+cd "$repo_root"
+
 required_files=(
   README.md
   docs/getting-started.md
@@ -17,10 +22,12 @@ for file in "${required_files[@]}"; do
   }
 done
 
+# README is part of the approved plan boundary, so keep this check isolated.
 rg -q "non-commercial" README.md
 
 rg -q "solo" docs/getting-started.md
-rg -q "/ba-do|/ba-start intake" docs/getting-started.md
+rg -q "/ba-do" docs/getting-started.md
+rg -q "/ba-start intake" docs/getting-started.md
 rg -q "/ba-next" docs/getting-started.md
 rg -q "/ba-status" docs/getting-started.md
 
